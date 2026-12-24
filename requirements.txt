@@ -1,3 +1,8 @@
 flask
 werkzeug
 requests
+aiohttp
+pycryptodome
+protobuf
+protobuf-decoder
+urllib3
